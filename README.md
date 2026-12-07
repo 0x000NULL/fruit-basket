@@ -4,6 +4,9 @@ The shared frontend crates of the Fruit Basket emulators (Strawberry, a Game Boy
 emulator, and Crabapple, an NES emulator) and of the Fruit Basket launcher: one design language,
 one software renderer, and the desktop plumbing every emulator needs, written once.
 
+Downloads, release notes and compatibility lists for every fruit are at
+https://projects.ethanaldrich.net/fruit-basket/.
+
 | crate | what it is |
 |---|---|
 | `basket-ui` | The design language ("paper, ink, one red") as a window-resolution software renderer: `tokens` (with `tokens.json`, kept in step by a test), `canvas` (tiny-skia + direct pixel writes), `text` (embedded OFL faces rasterised by fontdue), `widgets`, `drawings` (an SVG-subset parser for line art), `mark` (16x16 pixel marks from SVG), `fmt` (copy rules), `input` (per-frame input snapshot, rebindable key and pad maps over a `ButtonSet`, menu navigation through `MenuRoles`). |
