@@ -52,4 +52,8 @@ Linux builds need ALSA and udev headers (`libasound2-dev libudev-dev`).
 ## License
 
 MIT (see `LICENSE`). The bundled fonts (Archivo, Source Serif 4, IBM Plex Mono) are under the
-SIL Open Font License 1.1; their licence texts are in `basket-ui/assets/fonts/`.
+SIL Open Font License 1.1; their licence texts are in `basket-ui/assets/fonts/`. The Fruit Basket
+names, marks and icons are not covered by the MIT License; see `NOTICE`.
+
+Contributions: see [CONTRIBUTING.md](CONTRIBUTING.md). Security reports: see
+[SECURITY.md](SECURITY.md).

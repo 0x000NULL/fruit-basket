@@ -114,7 +114,7 @@ Saturn, and Dreamcast as CUE, GDI and CHD. Launcher-7e's builders are the first 
   than one console") and logged naming both fruits; it never falls through.
 - **iOS:** from the next disc fruit's pin (Peach), the importer refuses unmatched discs with the
   reason in the import result and asks about tied files in one sheet at the end of the import
-  (UI-SPEC §22, fruit-basket-ios `842fede`).
+  (UI-SPEC §22, fruit-basket-ios `50b5992`).
 - **Both apps** check the PS1 row themselves until fig's own probe lands, and test that check
   against `testdata/disc-probe` and its `MANIFEST.tsv`. Android's is `rust/fbandroid/src/ps1probe.rs`
   in fruit-basket-android.

@@ -53,7 +53,7 @@ So does a new variant on a public enum, for every exhaustive `match`. Add trait 
 default, new functions and new types instead, and prove it by building each consumer against the
 release candidate:
 
-1. For each consumer (Strawberry `GBA_Emulator`, `crabapple`, `mulberry`, `olive`, `pear`,
+1. For each consumer (`strawberry`, `crabapple`, `mulberry`, `olive`, `pear`,
    `fig`, `plum`, `cherry`, `kiwi`, `durian`, `coconut`, `kumquat`, `starfruit`, `fruit-basket-launcher`), make a throwaway worktree at
    its `HEAD` (`git worktree add --detach <scratch>/wt-<repo> HEAD`), so its checkout and `Cargo.lock` are
    not touched.
@@ -93,7 +93,7 @@ Coconut, Kumquat and Starfruit, and the launcher when it needs the release
 Pomegranate does not use the crates. It joins a coordinated refresh only for its own
 dependencies.
 
-Where things stand (2026-10-07): fruit-basket v0.5.0 is tagged (`f0b3a22`, tag CI green) and
+Where things stand (2026-10-07): fruit-basket v0.5.0 is tagged (`823b7d9`, tag CI green) and
 adopted by every consumer: Strawberry v1.7.1, Crabapple v1.0.0, Mulberry v0.3.1, Olive v0.3.0
 and the launcher v1.3.0 pin it. The launcher uses neither rumble nor system tags. The five
 classic fruits (Plum, Cherry, Kiwi, Durian, Coconut) were built on v0.6.0 and released v1.0.0 on
