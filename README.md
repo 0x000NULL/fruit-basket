@@ -1,11 +1,16 @@
 # fruit-basket
 
+These are the shared frontend crates behind Fruit Basket: 14 console emulators and one launcher for Windows, macOS and Linux; no BIOS files needed.
+
+<img src="docs/media/hero.png" alt="Crabapple's library screen, drawn with basket-ui" width="480">
+
+[![Download the Fruit Basket launcher](https://img.shields.io/badge/download-Fruit%20Basket%20launcher-c0392b)](https://projects.ethanaldrich.net/fruit-basket/launcher/)
+
+Or download one emulator alone: https://projects.ethanaldrich.net/fruit-basket/
+
 The shared frontend crates of the Fruit Basket emulators (Strawberry, a Game Boy Advance
 emulator, and Crabapple, an NES emulator) and of the Fruit Basket launcher: one design language,
 one software renderer, and the desktop plumbing every emulator needs, written once.
-
-Downloads, release notes and compatibility lists for every fruit are at
-https://projects.ethanaldrich.net/fruit-basket/.
 
 | crate | what it is |
 |---|---|
