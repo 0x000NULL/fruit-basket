@@ -10,24 +10,26 @@ Public site: https://projects.ethanaldrich.net/fruit-basket/
 
 Status is the fruit's `status` in the launcher feed (`released` or `growing`); Grenadine has no
 feed entry. Every repo below is public on GitHub under `0x000NULL`; builds are published on the site.
-Latest is the newest release on the site as of 2026-10-15, when Starfruit (No. 5) went live in the
-feed at v1.0.0 (site `049ea9b`). Kumquat (No. 14) went live at v1.0.0 the same day, alongside Fig
+Latest is the newest release on the site as of 2026-12-12. Peach (No. 13) went live in the feed at
+v0.1.0, an early preview, on 2026-12-11 (site `54ceaa8`). Starfruit (No. 5) went live in the
+feed at v1.0.0 on 2026-10-15 (site `049ea9b`). Kumquat (No. 14) went live at v1.0.0 the same day, alongside Fig
 v1.0.1 (site `0efa154`). The five classic fruits (Nos. 11, 17, 18,
 21 and 22) went live at v1.0.0 on 2026-10-13 (site `a929266`).
 
 | No. | Fruit | System | Repo | Binary | Status | Latest |
 |---:|---|---|---|---|---|---|
-| 1 | Pomegranate | PlayStation 2 | `pomegranate` | `ps2emu` | released | v0.5.0 |
+| 1 | Pomegranate | PlayStation 2 | `pomegranate` | `ps2emu` | released | v0.6.1 |
 | 2 | Strawberry | Game Boy Advance | `strawberry` | `strawberry` | released | v1.7.1 |
 | 3 | Grenadine | PlayStation 2 static recompiler | `grenadine` | `recomp` (a tool, not an emulator) | paused, no build, not in the feed | none |
 | 4 | Fig | PlayStation | `fig` | `fig` | released | v1.0.1 |
 | 5 | Starfruit | Nintendo 64 | `starfruit` | `starfruit` | released | v1.0.0 |
-| 6 | Mangosteen | GameCube | none yet | none yet | growing | none |
+| 6 | Mangosteen | GameCube | `mango` | none yet | growing, in development, no build | none |
 | 7 | Crabapple | NES / Famicom | `crabapple` | `crabapple` | released | v1.0.0 |
 | 8 | Mulberry | SNES | `mulberry` | `mulberry` | released | v0.3.1 |
 | 9 | Olive | Game Boy and Game Boy Color | `olive` | `olive` | released | v0.3.0 |
 | 10 | Pear | DS | `pear` | `pear` | released | v1.0.0 |
 | 11 | Plum | Genesis / Mega Drive | `plum` | `plum` | released | v1.0.0 |
+| 13 | Peach | Sega Saturn | `peach` | `peach` | released, early preview | v0.1.0 |
 | 14 | Kumquat | PSP | `kumquat` | `kumquat` | released | v1.0.0 |
 | 17 | Cherry | Master System and Game Gear | `cherry` | `cherry` | released | v1.0.0 |
 | 18 | Kiwi | PC Engine / TurboGrafx-16 | `kiwi` | `kiwi` | released | v1.0.0 |
