@@ -1,6 +1,6 @@
 # fruit-basket
 
-These are the shared frontend crates behind Fruit Basket: 14 console emulators and one launcher for Windows, macOS and Linux; no BIOS files needed.
+These are the shared frontend crates behind Fruit Basket: 15 console emulators and one launcher for Windows, macOS and Linux; no BIOS files needed.
 
 <img src="docs/media/hero.png" alt="Crabapple's library screen, drawn with basket-ui" width="480">
 
