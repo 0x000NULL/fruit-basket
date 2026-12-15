@@ -8,19 +8,19 @@ release order in [docs/RELEASING.md](docs/RELEASING.md).
 
 ## Rules
 
-- **Additive by default.** A new field on a public struct or a new variant on a public enum
-  breaks the apps that build those literals or match exhaustively. Add trait methods with a
+- Changes are additive by default. A new field on a public struct or a new variant on a public
+  enum breaks the apps that build those literals or match exhaustively. Add trait methods with a
   default, new functions and new types instead. A breaking change waits for a minor release and
   is listed in `CHANGELOG.md` with what each app has to fix.
-- **Shared dependencies move together.** The API carries `minifb`, `tiny-skia`, `gilrs` and
-  `toml` types, so their majors are pinned across every repository; see
-  [docs/DEPS.md](docs/DEPS.md) before bumping one.
-- **Design tokens stay in step.** `basket-ui/tokens.json` and `tokens.rs` are checked against
-  each other by a test.
-- **The disc-probe test files are synthetic.** They are built by code and contain no data from a
+- Shared dependencies move together. The API carries `minifb`, `tiny-skia`, `gilrs` and `toml`
+  types, so their majors are pinned across every repository. See [docs/DEPS.md](docs/DEPS.md)
+  before bumping one.
+- Design tokens stay in step. `basket-ui/tokens.json` and `tokens.rs` are checked against each
+  other by a test.
+- The disc-probe test files are synthetic. They are built by code and contain no data from a
   commercial disc ([testdata/disc-probe/README.md](testdata/disc-probe/README.md)).
-- **Commits and tags are signed.** Tags are never moved or reused: a broken release gets a new
-  patch version.
+- Commits and tags are signed. Tags are never moved or reused: a broken release gets a new patch
+  version.
 
 ## Commands
 
