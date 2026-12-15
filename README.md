@@ -8,9 +8,9 @@ These are the shared frontend crates behind Fruit Basket: 15 console emulators a
 
 Or download one emulator alone: https://projects.ethanaldrich.net/fruit-basket/
 
-The shared frontend crates of the Fruit Basket emulators (Strawberry, a Game Boy Advance
-emulator, and Crabapple, an NES emulator) and of the Fruit Basket launcher: one design language,
-one software renderer, and the desktop plumbing every emulator needs, written once.
+The Fruit Basket emulators (Strawberry, a Game Boy Advance emulator, and Crabapple, an NES emulator) and the Fruit
+Basket launcher all use these crates. They have the design language, the software renderer, and the desktop plumbing
+that every emulator needs, so that only gets written once.
 
 | crate | what it is |
 |---|---|
@@ -33,13 +33,12 @@ basket-app = { git = "https://github.com/0x000NULL/fruit-basket", tag = "v0.6.0"
 basket-build = { git = "https://github.com/0x000NULL/fruit-basket", tag = "v0.6.0" }
 ```
 
-Apps that pin their renders can enable `basket-ui`'s `testing` feature in their
-dev-dependencies: it exposes `Canvas::data` and `fmt::test_clock` (a frozen UTC clock, so date
-text does not depend on the host).
+Apps that pin their renders can enable `basket-ui`'s `testing` feature in their dev-dependencies. It exposes
+`Canvas::data` and `fmt::test_clock` (a frozen UTC clock, so date text doesn't depend on the host).
 
 The crates use edition 2024 and need Rust 1.89 or later. They expose `minifb`, `tiny-skia`,
-`gilrs` and `toml` types in their API, so an app pins those crates at the majors in
-[docs/DEPS.md](docs/DEPS.md); [CHANGELOG.md](CHANGELOG.md) lists what changed in each release.
+`gilrs` and `toml` types in their API, so an app has to pin those crates at the majors in
+[docs/DEPS.md](docs/DEPS.md). [CHANGELOG.md](CHANGELOG.md) lists what changed in each release.
 
 Linux builds need ALSA and udev headers (`libasound2-dev libudev-dev`).
 
