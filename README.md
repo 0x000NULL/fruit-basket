@@ -8,9 +8,9 @@ These are the shared frontend crates behind Fruit Basket: 15 console emulators a
 
 Or download one emulator alone: https://projects.ethanaldrich.net/fruit-basket/
 
-The Fruit Basket emulators (Strawberry, a Game Boy Advance emulator, and Crabapple, an NES emulator) and the Fruit
-Basket launcher all use these crates. They have the design language, the software renderer, and the desktop plumbing
-that every emulator needs, so that only gets written once.
+Two Fruit Basket emulators use these crates: Strawberry, a Game Boy Advance emulator, and Crabapple, an NES
+emulator. The Fruit Basket launcher uses them too. They have the design language, the software renderer and the
+desktop plumbing every emulator needs. So that only gets written once.
 
 | crate | what it is |
 |---|---|
@@ -18,9 +18,12 @@ that every emulator needs, so that only gets written once.
 | `basket-app` | The emulator-independent half of a frontend: `audio` (SPSC ring, resampler, cpal stream), `pacing` (frame clock), `saves` (`.sav` files over a `SaveRam`), `slots` (eight save-state slots per game in an app-defined `SlotFormat` over a `Snapshot`, plus a `<stem>.s<N>.png` picture when `Snapshot::picture_rgb` gives one), `prefs` (settings-file mechanics: unknown keys kept, a bad value costs only its key), `library` (folder scan, display names, index cache, label art and `covers/<stem>.png` copies of title captures, optional per-ROM system tags for library tabs, with the console behind a `Platform`), `pads` (gilrs gamepads to per-port masks and analog stick axes, and rumble through force feedback, one strength or one per motor), `icon` (the window icon on Windows and X11). |
 | `basket-build` | `build.rs` helper: the exe icon and version block on Windows. |
 
-An app supplies its console through small types: the picture size (`basket_ui::Screen`), a
-colour table for `Canvas::blit_indexed` (texel bit 15 = transparent), a `ButtonSet`, and
-implementations of `SaveRam`, `Snapshot` and `Platform`.
+An app supplies its console through small types:
+
+- the picture size (`basket_ui::Screen`)
+- a colour table for `Canvas::blit_indexed` (texel bit 15 = transparent)
+- a `ButtonSet`
+- implementations of `SaveRam`, `Snapshot` and `Platform`
 
 ## Using it
 
@@ -33,12 +36,12 @@ basket-app = { git = "https://github.com/0x000NULL/fruit-basket", tag = "v0.6.0"
 basket-build = { git = "https://github.com/0x000NULL/fruit-basket", tag = "v0.6.0" }
 ```
 
-Apps that pin their renders can enable `basket-ui`'s `testing` feature in their dev-dependencies. It exposes
-`Canvas::data` and `fmt::test_clock` (a frozen UTC clock, so date text doesn't depend on the host).
+Apps that pin their renders can turn on `basket-ui`'s `testing` feature in their dev-dependencies. It exposes
+`Canvas::data` and `fmt::test_clock`. That's a frozen UTC clock, so date text doesn't depend on the host.
 
-The crates use edition 2024 and need Rust 1.89 or later. They expose `minifb`, `tiny-skia`,
-`gilrs` and `toml` types in their API, so an app has to pin those crates at the majors in
-[docs/DEPS.md](docs/DEPS.md). [CHANGELOG.md](CHANGELOG.md) lists what changed in each release.
+The crates use edition 2024 and need Rust 1.89 or later. Their API exposes `minifb`, `tiny-skia`, `gilrs` and
+`toml` types. So an app has to pin those crates at the majors in [docs/DEPS.md](docs/DEPS.md).
+[CHANGELOG.md](CHANGELOG.md) lists what changed in each release.
 
 Linux builds need ALSA and udev headers (`libasound2-dev libudev-dev`).
 
@@ -56,8 +59,8 @@ Linux builds need ALSA and udev headers (`libasound2-dev libudev-dev`).
 ## License
 
 MIT (see `LICENSE`). The bundled fonts (Archivo, Source Serif 4, IBM Plex Mono) are under the
-SIL Open Font License 1.1; their licence texts are in `basket-ui/assets/fonts/`. The Fruit Basket
-names, marks and icons are not covered by the MIT License; see `NOTICE`.
+SIL Open Font License 1.1. Their licence texts are in `basket-ui/assets/fonts/`. The MIT License
+doesn't cover the Fruit Basket names, marks and icons. See `NOTICE`.
 
 Contributions: see [CONTRIBUTING.md](CONTRIBUTING.md). Security reports: see
 [SECURITY.md](SECURITY.md).
