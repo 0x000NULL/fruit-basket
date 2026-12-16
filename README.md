@@ -56,6 +56,12 @@ Linux builds need ALSA and udev headers (`libasound2-dev libudev-dev`).
   feed.
 - [docs/DEPS.md](docs/DEPS.md): the shared dependency versions and how to bump them together.
 
+## How it's built
+
+Most of this code is written by an AI coding agent. I set the rules it works under and the
+documents it can use. I write some of the code myself and review the rest. I test the builds by
+hand and decide what ships.
+
 ## License
 
 MIT (see `LICENSE`). The bundled fonts (Archivo, Source Serif 4, IBM Plex Mono) are under the
