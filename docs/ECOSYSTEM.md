@@ -46,7 +46,7 @@ v1.0.1 (site `0efa154`). The five classic fruits (Nos. 11, 17, 18,
   with no build, so it has no `LAUNCHER` file and no feed entry.
 - **Starfruit** (No. 5) is a Nintendo 64 emulator in Rust for Windows, macOS and Linux (`.z64`,
   `.n64`, `.v64`, also inside a `.zip`), on the fruit-basket crates (v0.6.0). It needs no PIF ROM:
-  it boots cartridges with its own CIC/IPL3 HLE. The RDP is a clean-room software rasteriser with no
+  it boots cartridges with its own CIC/IPL3 HLE. The RDP is a software rasteriser with no
   microcode HLE. Desktop builds are PGO-built and keep their threads on one L3 cache group
   (`STARFRUIT_PIN=0` turns that off). GoldenEye passes the speed gate on a quiet machine and can drop
   frames in heavy scenes on a loaded one or on phones (2026-10-15). It is on CORE-ABI v1.5.
@@ -75,7 +75,7 @@ v1.0.1 (site `0efa154`). The five classic fruits (Nos. 11, 17, 18,
   only, with no BIOS. Released v1.0.0 on 2026-10-13 (tag on `c3cdba1`).
 - **Kumquat** (No. 14) is a PSP emulator in Rust for Windows, macOS and Linux (`.iso`, `.cso`,
   `.chd` and DRM-free `EBOOT.PBP`), on the fruit-basket crates (v0.6.0). Like Fig it needs no
-  firmware: it runs games on its own clean-room HLE kernel, with its own ATRAC3/ATRAC3plus decoder
+  firmware: it runs games on its own HLE kernel, with its own ATRAC3/ATRAC3plus decoder
   and the `rusty_h264` crate for movies. The memory stick is a folder in its data directory. It is
   the first core on CORE-ABI v1.6. Released v1.0.0 on 2026-10-15 (tag on `37d56d2`).
 - **Cherry** (No. 17) is a Master System, Mark III and Game Gear emulator in Rust for Windows,
@@ -86,7 +86,7 @@ v1.0.1 (site `0efa154`). The five classic fruits (Nos. 11, 17, 18,
   v1.0.0 on 2026-10-13 (`120ded9`).
 - **Durian** (No. 21) is a Neo Geo (MVS and AES cartridge) emulator in Rust for Windows, macOS and
   Linux, on the fruit-basket crates (v0.6.0). It plays MAME-style `.zip` sets (`mslug.zip`) and
-  `.neo` files. It has its own clean-room HLE BIOS, so it needs no BIOS file. A set's chips share
+  `.neo` files. It has its own HLE BIOS, so it needs no BIOS file. A set's chips share
   no one game extension, so the launcher finds sets through the feed's `members` key (launcher
   v1.4.0, see [LAUNCHER-CONTRACT.md](LAUNCHER-CONTRACT.md#members)). It is the first core on
   CORE-ABI v1.4. Released v1.0.0 on 2026-10-13 (`3f748f2`).

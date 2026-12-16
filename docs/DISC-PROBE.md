@@ -76,7 +76,7 @@ shared extensions.
 
 Notes:
 
-- Each signature's source is recorded in its owner's CLEAN-ROOM; a row is final only once the
+- Each signature's source is recorded in its owner's SOURCES; a row is final only once the
   owner has done so. Fig's PS1 row stays owed until then.
 - PS1 and PS2 share the PVD identifier `PLAYSTATION`; the `BOOT`/`BOOT2` line is what separates
   them. The `PSX.EXE` alternative is the one place a PS1 disc has no `SYSTEM.CNF`. Fig confirms
